@@ -9,20 +9,17 @@ Contest limit: 1-240 characters, one sentence.
 import os
 
 
-def hook():
-    return (
-        "Give every daily check-in a random chance to drop a "
-        "'Streak Spark' fragment, and let seven fragments mint a "
-        "rare badge"
-    )
-
-
-def cost():
-    return " — missing a day costs a real shot at something scarce."
+FRAGMENTS = (
+    "Give every daily check-in a random chance to drop a "
+    "'Streak Spark' fragment, and let seven fragments mint a "
+    "rare badge",
+    " — missing a day costs a real shot at something scarce.",
+)
 
 
 def build_entry():
-    return hook() + cost()
+    """Assemble the one-sentence entry from its two fragments."""
+    return "".join(FRAGMENTS)
 
 
 def main():
